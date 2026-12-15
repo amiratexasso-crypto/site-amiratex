@@ -863,7 +863,7 @@ about1: `<p><strong>AMIRATEX</strong> est un opérateur français spécialisé d
 <p>Nous proposons aux <strong>grossistes, importateurs, distributeurs et revendeurs professionnels</strong> une gamme adaptée aux différents marchés internationaux, comprenant :</p>
 
 <p class="about-products">
-    Crème Été – Crème Hiver – Grade A Été – Grade A Hiver – Grade B Été – Grade B Hiver – Original Camion 18 tonnes – Chaussures & Sacs – Matières de recyclage - Ecrémé – Mixte Tropical – Palette Export 500 kg minimum
+    Crème Été – Crème Hiver – Grade A Été – Grade A Hiver – Grade B Été – Grade B Hiver – Original Camion 18 tonnes – Chaussures & Sacs – Matières de recyclage – Écrémé – Mixte Tropical – Palette Export (500 kg minimum, réservée au marché européen).
 </p>
 
 </p>`,
@@ -1019,7 +1019,7 @@ requestQuote: "Demander un devis"
 <p>We offer <strong>wholesalers, importers, distributors and professional resellers</strong> a range adapted to different international markets, including:</p>
 
 <p class="about-products">
-    Summer Crème – Winter Crème – Grade A Summer – Grade A Winter – Grade B Summer – Grade B Winter – Original Truck 18 tonnes – Shoes & Bags – Recycling Materials - Skimmed – Tropical Mix – Export Pallet 500 kg minimum
+    Summer Crème – Winter Crème – Grade A Summer – Grade A Winter – Grade B Summer – Grade B Winter – Original Truck 18 tonnes – Shoes & Bags – Recycling Materials - Skimmed – Tropical Mix – Export Pallets (minimum order: 500 kg, exclusively for the European market).
 </p>
 
 </p>`,
